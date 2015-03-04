@@ -1,0 +1,24 @@
+Ниже будет приведена таблица званий и соответствующих им требований по жетонам отличия в бою.
+|Жетоны отличия/Звание|РККА|Wehrmacht|
+|0|Красноармеец|Schutze|
+|20|Красноармеец|Oberschutze|
+|50|Ефрейтор|Gefreiter|
+|75|Ефрейтор|Obergefreiter|
+|100|Ефрейтор|Stabsgefreiter|
+|150|Младший сержант|Unterofficier|
+|450|Сержант|Unterfeldwebel|
+|750|Старший сержант|Feldwebel|
+|1.150|Старший сержант|Oberfeldwebel|
+|2.000|Старшина|Stabsfeldwebel|
+|4.000|Младший Лейтенант|Leutnant|
+|8.000|Лейтенант|Leutnant|
+|11.500|Старший Лейтенант|Oberleutnant|
+|15.000|Капитан|Hauptmann|
+|20.000|Майор|Major|
+|25.000|Подполковник|Oberstleutnant|
+|35.000|Полковник|Oberst|
+|60.000|Генерал-майор|Generalmajor|
+|90.000|Генерал-лейтенант|Generalleutnant|
+|140.000|Генерал-полковник|General der Infanterie|
+|200.000|Генерал армии|Generaloberst|
+|300.000|Маршал Советского Союза|Generalfieldmarshall|
